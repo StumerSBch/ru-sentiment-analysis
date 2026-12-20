@@ -1,0 +1,13 @@
+test_batch (test_05.TestApp.test_batch) ... ok
+test_empty (test_05.TestApp.test_empty) ... ok
+test_errors (test_05.TestApp.test_errors) ... ok
+test_formats (test_05.TestApp.test_formats) ... ok
+test_single (test_05.TestApp.test_single) ... ok
+test_csv_order (test_06.Check06.test_csv_order) ... ok
+test_interface (test_06.Check06.test_interface) ... 2026-12-21 01:13:11.663 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 2.310s
+
+OK
