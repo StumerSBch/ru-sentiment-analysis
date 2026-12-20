@@ -9,7 +9,7 @@ base = folder.parent if folder.name == "notebooks" else folder
 path = next((p for p in (base / "models" / "baseline.joblib", folder / "baseline.joblib")
              if p.is_file()), None)
 if path is None:
-    raise FileNotFoundError("Поместите baseline.joblib в папку models или рядом с ноутбуком.")
+    raise FileNotFoundError("Поместите baseline.joblib в папку models или в корень проекта.")
 
 model = joblib.load(path)
 
