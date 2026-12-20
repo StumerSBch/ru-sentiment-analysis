@@ -1,0 +1,28 @@
+{
+  "train": {
+    "speech": 2404,
+    "skip": 3618,
+    "positive": 5444,
+    "neutral": 10050,
+    "negative": 3278
+  },
+  "val": {
+    "speech": 267,
+    "neutral": 1117,
+    "skip": 402,
+    "negative": 364,
+    "positive": 605
+  },
+  "test": {
+    "neutral": 1420,
+    "positive": 536,
+    "skip": 346,
+    "speech": 407,
+    "negative": 258
+  },
+  "excluded": {
+    "test_overlap": 591,
+    "repeat": 51,
+    "conflict": 27
+  }
+}
