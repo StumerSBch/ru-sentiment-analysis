@@ -1,0 +1,36 @@
+{
+  "data": {
+    "train": 24794,
+    "validation": 2755,
+    "features": 20422
+  },
+  "tfidf": {
+    "analyzer": "word",
+    "token_pattern": "[а-яёa-z0-9_]+",
+    "ngram_range": [
+      1,
+      1
+    ],
+    "min_df": 2,
+    "lowercase": true,
+    "sublinear_tf": true,
+    "use_idf": true,
+    "smooth_idf": true,
+    "norm": "l2"
+  },
+  "logistic_regression": {
+    "C": 4.0,
+    "solver": "lbfgs",
+    "max_iter": 400,
+    "tol": 1e-05,
+    "random_state": 42,
+    "class_weight": null
+  },
+  "versions": {
+    "python": "3.12.16",
+    "sklearn": "1.8.0",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "joblib": "1.5.3"
+  }
+}
