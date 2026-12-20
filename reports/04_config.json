@@ -1,0 +1,68 @@
+{
+  "variants": {
+    "03": {},
+    "word": {
+      "ngram_range": [
+        1,
+        2
+      ]
+    },
+    "char": {
+      "analyzer": "char_wb",
+      "ngram_range": [
+        3,
+        5
+      ]
+    },
+    "balanced": {
+      "class_weight": "balanced"
+    }
+  },
+  "train": 24794,
+  "val": 2755,
+  "python": "3.13.18",
+  "sklearn": "1.6.1",
+  "tfidf": {
+    "analyzer": "char_wb",
+    "binary": false,
+    "decode_error": "strict",
+    "dtype": "<class 'numpy.float64'>",
+    "encoding": "utf-8",
+    "input": "content",
+    "lowercase": true,
+    "max_df": 1.0,
+    "max_features": null,
+    "min_df": 2,
+    "ngram_range": [
+      3,
+      5
+    ],
+    "norm": "l2",
+    "preprocessor": null,
+    "smooth_idf": true,
+    "stop_words": null,
+    "strip_accents": null,
+    "sublinear_tf": true,
+    "token_pattern": "(?u)\\b\\w\\w+\\b",
+    "tokenizer": null,
+    "use_idf": true,
+    "vocabulary": null
+  },
+  "classifier": {
+    "C": 4,
+    "class_weight": null,
+    "dual": false,
+    "fit_intercept": true,
+    "intercept_scaling": 1,
+    "l1_ratio": null,
+    "max_iter": 400,
+    "multi_class": "deprecated",
+    "n_jobs": null,
+    "penalty": "l2",
+    "random_state": 42,
+    "solver": "lbfgs",
+    "tol": 1e-05,
+    "verbose": 0,
+    "warm_start": false
+  }
+}
