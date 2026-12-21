@@ -105,7 +105,7 @@ py -3.12 -m venv .venv05
 
 | Этап | Материалы |
 |---|---|
-| 01. Постановка задачи | [Описание и источники](README_01.md) · [Отчёт Word](reports/01.docx) |
+| 01. Постановка задачи | [Описание и источники](README_01.md) · [Отчёт Word](reports/отчет%20задания%2001.docx) |
 | 02. Подготовка данных | [Инструкция](README_02.md) · [Notebook исследования](notebooks/02_RuSentiment.ipynb) |
 | 03. Базовая модель | [Notebook](notebooks/03.ipynb) · [Инструкция](README_03.md) · [Результаты](WriteUp_03.md) |
 | 04. Эксперименты | [Notebook](notebooks/04.ipynb) · [Инструкция](README_04.md) · [Сравнение вариантов](WriteUp_04.md) |
